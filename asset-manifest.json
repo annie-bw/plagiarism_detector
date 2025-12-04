@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/plagiarism-detector/static/css/main.33c1a114.css",
+    "main.js": "/plagiarism-detector/static/js/main.5a43c9e0.js",
+    "static/js/453.d43fc5c5.chunk.js": "/plagiarism-detector/static/js/453.d43fc5c5.chunk.js",
+    "index.html": "/plagiarism-detector/index.html",
+    "main.33c1a114.css.map": "/plagiarism-detector/static/css/main.33c1a114.css.map",
+    "main.5a43c9e0.js.map": "/plagiarism-detector/static/js/main.5a43c9e0.js.map",
+    "453.d43fc5c5.chunk.js.map": "/plagiarism-detector/static/js/453.d43fc5c5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33c1a114.css",
+    "static/js/main.5a43c9e0.js"
+  ]
+}
